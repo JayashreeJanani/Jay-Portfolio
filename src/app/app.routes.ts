@@ -11,6 +11,7 @@ import { TheOtherSideOfMidnightComponent } from './pages/reviews/the-other-side-
 import { ResumeComponent } from './pages/resume/resume.component';
 import { TwilightComponent } from './pages/reviews/twilight/twilight.component';
 import { BeyondTheCaseFilesComponent } from './pages/reviews/beyond-the-case-files/beyond-the-case-files.component';
+import { AphroditeComponent } from './pages/reviews/aphrodite/aphrodite.component';
 export const routes: Routes = [
 
       {
@@ -64,6 +65,10 @@ export const routes: Routes = [
     path: 'books/beyond-the-case-files/review',
     component: BeyondTheCaseFilesComponent
   },
+  {
+  path: 'books/aphrodite/review',
+  component: AphroditeComponent
+},
    {
     path: 'resume',
     component: ResumeComponent

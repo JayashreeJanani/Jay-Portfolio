@@ -317,6 +317,16 @@
 }
 
 
+/* The Deal */
+
+.book-eleven {
+  top: 285px;
+  left: 43%;
+
+  transform: rotate(-5deg);
+}
+
+
 /* ==========================================
    CURRENTLY READING
 ========================================== */
@@ -718,6 +728,11 @@
     right: 24%;
   }
 
+ .book-eleven {
+  top: 260px;
+  left: 42%;
+}
+
   .timeline-card {
     max-width: 350px;
   }
@@ -787,9 +802,35 @@
   }
 
   .current-badge,
-  .next-badge {
-    top: -18px;
-  }
+ .next-badge {
+  position: absolute;
+
+  top: -14px;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  z-index: 2;
+
+  white-space: nowrap;
+
+  padding: 7px 12px;
+
+  border: 1px solid #f0c8d6;
+  border-radius: 999px;
+
+  background: #fff0f5;
+  color: #d9467a;
+
+  font-size: 9px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+
+  box-shadow:
+    0 8px 18px rgba(217, 70, 122, 0.15);
+}
 
 
   /* ---------------------------------------
